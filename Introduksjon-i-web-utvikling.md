@@ -9,6 +9,7 @@ Vi vil bruke samme struktur for alle våre økter:
 * Oppgaver (vanligvis problemløsning, men i starten kan være en del imitasjon)
 * Vurderingskriterier for å bestå oppgaven
 * Godkjenningsprosedurer
+
 Vi etterstreber å bruke norsk (vanligvis bokmål) så mye som mulig. Vi sjekker de norske begrepene mot Det Norske Akademis Ordbok (sett inn linken med markdown: naob.no). Vi vil bruke engelske begrep og uttrykk der hvor oversettelse virker uegnet (en følelse). Disse vil vi prøve alltid å legge i anførselstegn.
 
 Vi bruker Oxford dictionary som et grunnlag for engelske begrep og uttrykk.
