@@ -8,8 +8,8 @@ There are 3 subjects:
 There will be 12 mentors. 
 
 Plan for øktene (sykluser):
-* Uke 35: [Introduksjon i web-utvikling](../Introduksjon-i-web-utvikling)
-* Uke 36: [Om HyperText Markup Language](../HyperText-Markup-Language)
+* Uke 35: [Introduksjon i web-utvikling](../wiki/Introduksjon-i-web-utvikling)
+* Uke 36: [Om HyperText Markup Language](../wiki/HyperText-Markup-Language)
 
 
 
