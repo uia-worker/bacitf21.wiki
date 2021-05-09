@@ -15,6 +15,8 @@ Vi etterstreber å bruke norsk (vanligvis bokmål) så mye som mulig. Vi sjekker
 
 Vi bruker Oxford dictionary som et grunnlag for engelske begrep og uttrykk.
 
+# Økt 1: Moderne Applikasjonsutvikling
+
 ## Viktige begreper
 
 <dl>
