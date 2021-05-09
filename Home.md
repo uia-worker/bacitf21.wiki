@@ -7,5 +7,8 @@ There are 3 subjects:
 
 There will be 12 mentors. 
 
+Plan for øktene (sykluser):
+* Uke 35: [I'm an inline-style link]()
+
 
 
