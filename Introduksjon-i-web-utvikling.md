@@ -40,6 +40,8 @@ En annen viktig del, som man må kunne som utvikler av webapplikasjoner, er VERS
 
 En foreløpig siste del som må nevnes er FEILRETTING, som også kalles for DEBUGGING (som kommer fra det engelske ordet "bug", og kan fritt oversettes til norsk som "avlusing"). Selv om datasystemer opererer basert på en streng logikk og enkle basismodeller (0 og 1), viser erfaring (referanse?) at BUGS er ikke mulig å unngå. Derfor trenger ethvert systemutviklingsprosjekt som etterstreber kvalitet etablere kontinuerlige rutiner for oppdagelse av BUGS. DEBUGGING er et tiltak på veien mot en bedre kvalitet av datasystemer som mennesker skaper. 
 
+(nevne FILSTRUKTUR som eget viktig området? mange "boilerplates" som finnes nå, så kan være viktig og er også relatert til DATALAGRING)
+
 ---
 
 ## Viktige teknologier
