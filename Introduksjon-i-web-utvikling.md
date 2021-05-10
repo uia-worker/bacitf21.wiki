@@ -25,12 +25,19 @@ Vi bruker Oxford dictionary som et grunnlag for engelske begrep og uttrykk.
 
 <dt>App</dt>
 <dd>(mindre) program (applikasjon) laget til bruk på smarttelefoner, nettbrett o.l. ("App," n.d.)</dd>
+
+<dt>Node</dt>
+<dd>blant annet knute; knutepunkt; forgreningspunkt; IT: datamaskin som inneholder en kopi av et større dataregister, som den sammen med andre datamaskiner er med på å verifisere og loggføre ("Node," n.d.)</dd>
+
+<dt>Agent</dt>
+<dd>
+blant annet FAGSPRÅK: noen eller noe som handler eller får noe til å hende ("Agent," n.d.)</dd>
 <dl>
 
 ---
 ## Viktig å lære
 
-Siden web er basert på verdensomspennende nettverk datakommunikasjon og informasjonsspredning, består en webapplikasjon av programmer som fysisk er lagret på mange steder i dette nettverket. For å kunne utviklet en webapplikasjon må man lære litt om mange forskjellige ting og også forstå hvordan disse tingene henger sammen.
+Siden web er basert på verdensomspennende nettverk for datakommunikasjon og informasjonsspredning, består en webapplikasjon av programmer som fysisk er lagret i mange noder/agenter i dette nettverket. For å kunne begynne med utvikling av en webapplikasjon, må man lære litt om mange forskjellige ting og også forstå hvordan disse tingene henger sammen.
 
 Lagring av data er en av de viktigste forutsetningene for å kunne implementere informasjonsssystemer. Data kan bli lagret på mange forskjellige former, for eksempel, som filer på en harddisk eller en SD kort, som poster i en regnark eller som instruksjoner i et hurtigminne, som de mest utbredte regnemaskinene i dag har. Så den første viktige tingen, som vi må se på er DATALAGRING. (kanskje nevne at datalagring er knyttet til modeller og tilstander?)
 
@@ -88,6 +95,11 @@ En foreløpig siste del som må nevnes er FEILRETTING, som også kalles for DEBU
 
 ## Referanser
 
+Agent. (n.d). In Det Norske Akademis Ordbok. Retreived May 10, 2021, from https://naob.no/ordbok/agent
+
 App. (n.d). In Det Norske Akademis Ordbok. Retreived May 7, 2021, from https://naob.no/ordbok/app
 
 Applikasjon. (n.d). In Det Norske Akademis Ordbok. Retrieved May 7, 2021, from https://naob.no/ordbok/applikasjon
+
+Node. (n.d). In Det Norske Akademis Ordbok. Retrieved May 10, 2021, from https://naob.no/ordbok/node
+
