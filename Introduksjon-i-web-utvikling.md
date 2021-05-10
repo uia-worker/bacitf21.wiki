@@ -37,7 +37,7 @@ blant annet FAGSPRÅK: noen eller noe som handler eller får noe til å hende ("
 ---
 ## Viktig å lære
 
-Siden web er basert på verdensomspennende nettverk for datakommunikasjon og informasjonsspredning, består en webapplikasjon av programmer som fysisk er lagret i mange noder/agenter i dette nettverket. For å kunne begynne med utvikling av en webapplikasjon, må man lære litt om mange forskjellige ting og også forstå hvordan disse tingene henger sammen.
+Siden web er basert på et verdensomspennende nettverk for datakommunikasjon og informasjonsspredning, består en webapplikasjon av programmer som fysisk er lagret i mange noder/agenter i dette nettverket. For å kunne begynne med utvikling av en webapplikasjon, må man lære litt om mange forskjellige ting og også forstå hvordan disse tingene henger sammen.
 
 Lagring av data er en av de viktigste forutsetningene for å kunne implementere informasjonsssystemer. Data kan bli lagret på mange forskjellige former, for eksempel, som filer på en harddisk eller en SD kort, som poster i en regnark eller som instruksjoner i et hurtigminne, som de mest utbredte regnemaskinene i dag har. Så den første viktige tingen, som vi må se på er DATALAGRING. (kanskje nevne at datalagring er knyttet til modeller og tilstander?)
 
