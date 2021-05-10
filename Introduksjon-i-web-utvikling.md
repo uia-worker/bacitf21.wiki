@@ -71,6 +71,7 @@ En foreløpig siste del som må nevnes er FEILRETTING, som også kalles for DEBU
 * Redis (caching, data persistence, data types)
 * Markdown
 * Sass (variables, mixins, extending partials)
+* OData.org
 
 ### Versjonskontroll og Debugging (relatert til kontinuerlig utvikling)
 * Git
