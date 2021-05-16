@@ -10,6 +10,4 @@ There will be 12 mentors.
 Plan for øktene (sykluser):
 * Uke 35: [Introduksjon i web-utvikling](../wiki/1.-Introduksjon-i-web-utvikling)
 * Uke 36: [Om HyperText Markup Language](../wiki/2.-HyperText-Markup-Language)
-
-
-
+* Uke 37: [Om Cascading Style Sheets]
