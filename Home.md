@@ -1,9 +1,9 @@
 # Welcome to the bachelor studies in IT and Information systems!
 This is first-semester program. 
 There are 3 subjects:
-* IS-100
-* IS-104
-* IS-114
+* IS-100 (tirsdager kl. 10-12 og fredager kl. 8-13 = 7 timer)
+* IS-104 (onsdager kl. 8-13 = 5 timer)
+* IS-114 (mandager og torsdager kl. 10-14 = 8 timer)
 
 There will be 12 mentors. 
 
