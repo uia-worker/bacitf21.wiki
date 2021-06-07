@@ -7,6 +7,8 @@ There are 3 subjects:
 
 There will be 12 mentors. 
 
+Schedule for a typical week:
+
 ![Tentativ plan høsten 2021 (versjon 7. juni 2021)](https://github.com/uia-worker/bacitf21/blob/main/images/tentative-schedule-v2021-06-07.png)
 
 Plan for øktene (sykluser):
