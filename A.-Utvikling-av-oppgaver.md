@@ -28,3 +28,5 @@ Plassere et div-element over et annet. https://stackoverflow.com/questions/29411
 Poulin, Richard. The Language of Graphic Design Revised and Updated (p. 65). Rockport Publishers. Kindle Edition. 
 
 http://web.mit.edu/6.813/www/sp18/classes/07-output/
+
+http://paulbourke.net/dataformats/bitmaps/
