@@ -26,3 +26,5 @@ https://www.datasciencecentral.com/profiles/blogs/two-new-deep-conjectures-in-pr
 Plassere et div-element over et annet. https://stackoverflow.com/questions/2941189/how-to-overlay-one-div-over-another-div?rq=1
 
 Poulin, Richard. The Language of Graphic Design Revised and Updated (p. 65). Rockport Publishers. Kindle Edition. 
+
+http://web.mit.edu/6.813/www/sp18/classes/07-output/
