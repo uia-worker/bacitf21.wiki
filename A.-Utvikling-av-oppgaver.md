@@ -15,9 +15,12 @@ Bruker omvendt design:
 
 F - Formål, B - Bevis, O - Oppgave
 
-(F1) Realisere et design for en NETTLESER, som kan tolke HTML, CSS og JavaScript, basert på grunnelementer i grafisk design.
-(B1) Demonstrere løsninger og diskutere styrker og svakheter både innen en gruppe og også i større plenum.
-(O1) Først enkle oppgaver, for eksempel, (O1-1) designe sider med ett punkt, som kan vises i en nettleser, endre farge, størrelse og posisjon til dette punktet; (01-2) sørge for at det ser likt ut i flere nettleser, inkludert mobile platformer (iOS og Android); ... etterhvert mer utfordrende med linje, figur/kontur og form osv.
+* (F1) Realisere et design for en NETTLESER, som kan tolke HTML, CSS og JavaScript, basert på grunnelementer i grafisk design.
+* (B1) Utvikle og presentere løsninger, samt diskutere styrker og svakheter både gruppevis i et større plenum.
+* (O1) Først enkle oppgaver, for eksempel, 
+  * (O1-1) designe sider med ett punkt, som kan vises i en nettleser, endre farge, størrelse og posisjon til dette punktet; 
+  * (01-2) sørge for at det ser brukbart ut i de mest brukte nettleser-applikasjonene, inkludert nettlesre-applikasjoner for mobile platformer (iOS og Android); 
+  * ... etterhvert gradvis mer utfordrende med linje, figur/kontur, form, mønster osv.
 
 
 # Referanser
