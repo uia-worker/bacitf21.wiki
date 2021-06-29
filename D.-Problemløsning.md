@@ -7,4 +7,8 @@
 * Plan for dokumentering
 
 ## Formulering av mål
-Eksempler: forbedre forståelsen av webutvikling eller øke kunnskapen om HTML og dets betydning i webutvikling.
+Eksempler: 
+* forbedre forståelsen av webutvikling 
+* øke kunnskapen om HTML og dets betydning i webutvikling
+* forbedre forståelse av prosjektadministrasjon i prosjekter med IT-artefakt (eller flere)
+* øke kunnskapen om eksisterende praksiser for prosjektgjennomføring (Karlsen's måte og Automattic måte)
