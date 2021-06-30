@@ -33,3 +33,5 @@ Poulin, Richard. The Language of Graphic Design Revised and Updated (p. 65). Roc
 http://web.mit.edu/6.813/www/sp18/classes/07-output/
 
 http://paulbourke.net/dataformats/bitmaps/
+
+https://www.worldpop.org/sdi/introapi
