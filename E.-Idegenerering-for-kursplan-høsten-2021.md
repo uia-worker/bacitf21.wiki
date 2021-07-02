@@ -19,7 +19,7 @@
   * femte uke arbeid med å gi designet "liv" fortsetter
   * sjette uke arbeid med evaluering
   * syvende uke rapport og presentasjon (arbeidskrav) til godkjenning
-  * åttende til elevte uke (4 uker) arbeid med ikke direkte prosjektrelatert temaer (design for "små" skjermer, mønstre i det grafiske brukergrensesnittet, samsvar med standarder osv.)
+  * åttende til elevte uke (4 uker) arbeid med ikke direkte prosjektrelaterte temaer (design for "små" skjermer, mønstre i det grafiske brukergrensesnittet, samsvar med standarder osv.)
   * tolvte til fjortende uke arbeid med prototyping av IS-104 prosjektet
 
 # Referanser
