@@ -1,7 +1,7 @@
 # Diskusjon 2.7.2021 (Niels og Janis)
 * gjenbruker videoer fra 2020; nye videoer relatert til "imitasjons"-caset (_HowWeRoll_ **TODO: lage egen side**)
 * karakterkrav (hva skal til? kriteriet001: hvor stor del klarer de å dra inn fra pensum? )
-* pensum (avklart 2.7.21) --> (Karlsen, 2005), Karslen, 2020) og ressurser på WWW (blant annet denne wikien)
+* pensum (avklart 2.7.21) --> (Karlsen, 2005), (Karslen, 2020) og ressurser på WWW (blant annet denne wikien)
 * eksamenskrav (en godkjent rapport, som kan bestå av flere dokumentartefakter og en presentasjon relatert til "imitasjons"-caset)
 * eksamen --> en skriftlig rapport, som da består av forskjellige deler; en mulig mal (her viser vi et eksempel):
   * innledningsdel (tittel, forfatterliste, abstrakt, nøkkelord, introduksjon, bakgrunn, artefaktbehov)
