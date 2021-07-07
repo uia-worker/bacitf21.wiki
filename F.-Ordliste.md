@@ -1,7 +1,7 @@
 # Diverse ord og uttrykk
 <dl>
 <dt>Bootstrap</dt>
-<dd>ifølge ("Bootstrap," n.d.) og i kategorien _IT_ er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
+<dd>ifølge ("Bootstrap," n.d.) og i kategorien <em>IT</em>er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
 
 # Referanser
 Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap 
