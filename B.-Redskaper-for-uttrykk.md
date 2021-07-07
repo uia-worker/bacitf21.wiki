@@ -3,21 +3,31 @@
 ### Viktige begrep
 
 En piksel - FOTO, TEKNIKK  minste enhet i et digitalt bilde ; billedelement ; billedpunkt (ref. naob)
+<dl>
+<dt>Skjerm</dt>
+<dd> ... </dd> 
+</dl>
 
-Skjerm - 
+<dl>
+<dt>Skjermoppløsning</dt>
+<dd>antall billedpunkter på en skjerm</dd> 
+</dl>
 
-Skjermoppløsning - antall billedpunkter på en skjerm
+<dl>
+<dt>Font</dt>
+<dd>sett av skrifttegn av en bestemt type ; skriftsnitt ; skrifttype ; tegnsett (Font, n.d,)</dd> 
+</dl>
 
-Font - sett av skrifttegn av en bestemt type ; skriftsnitt ; skrifttype ; tegnsett
+# Foreløpige tanker
 
 Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempel, i barneårene oppfatter man visuelt stimuli annerledes enn når man blir voksen. 
 
 ## Referanser
-(Font, 1). http://dynamicstatements.com/glossary.aspx
-
-https://naob.no/ordbok/font_1
+(Font, n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/font_1
 
 https://tldp.org/HOWTO/Font-HOWTO/fontech.html
+
+http://dynamicstatements.com/glossary.aspx
 
 
 
