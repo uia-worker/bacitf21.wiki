@@ -5,7 +5,7 @@
 </dl>
 <dl>
 <dt>Standard</dt>
-<dd> 2 sett av vedtatte prinsipper eller regler for hvordan noe skal være ("Standard," n.d.)</dd>
+<dd> sett av vedtatte prinsipper eller regler for hvordan noe skal være ("Standard," n.d.)</dd>
 </dl>
 
 # Referanser
