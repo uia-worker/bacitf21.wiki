@@ -1,0 +1,1 @@
+# Diverse ord og uttrykk
