@@ -8,7 +8,7 @@
 
 <dl>
 <dt>Skjerm (digital)</dt>
-<dd>(flate på en) elektronisk enhet som kan vise grafikk (Skjerm, n.d.)/dd> 
+<dd>(flate på en) elektronisk enhet som kan vise grafikk (Skjerm, n.d.)</dd> 
 </dl>
 
 <dl>
