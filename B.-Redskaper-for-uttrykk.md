@@ -1,16 +1,19 @@
 # Redskaper for uttrykk
 ## Skjerm
 ### Viktige begrep
-
-En piksel - FOTO, TEKNIKK  minste enhet i et digitalt bilde ; billedelement ; billedpunkt (ref. naob)
 <dl>
-<dt>Skjerm</dt>
-<dd> ... </dd> 
+<dt>Piksel</dt>
+<dd>FOTO, TEKNIKK  minste enhet i et digitalt bilde ; billedelement ; billedpunkt (Piksel, n.d.)</dd>
+</dl>
+
+<dl>
+<dt>Skjerm (digital)</dt>
+<dd>(flate på en) elektronisk enhet som kan vise grafikk (Skjerm, n.d.)/dd> 
 </dl>
 
 <dl>
 <dt>Skjermoppløsning</dt>
-<dd>antall billedpunkter på en skjerm</dd> 
+<dd>IT  oppløsning på en digital skjerm; oppløsning: IT, FOTO  finkornethet i film ; billedpunkters tetthet på fotografi eller skjerm (Skjermoppløsning, n.d.; Oppløsning, n.d.)</dd> 
 </dl>
 
 <dl>
@@ -24,6 +27,12 @@ Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempe
 
 ## Referanser
 (Font, n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/font_1
+
+(Oppløsning, n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/oppl%C3%B8sning
+
+(Skjerm, n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/skjerm
+
+(Skjermoppløsning, n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/skjermoppl%C3%B8sning
 
 https://tldp.org/HOWTO/Font-HOWTO/fontech.html
 
