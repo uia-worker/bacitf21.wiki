@@ -31,6 +31,8 @@
 
 Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempel, i barneårene oppfatter man visuelt stimuli annerledes enn når man blir voksen. 
 
+Tanke: bruke noe som lignde på "Style Stage" prosjekt? https://stylestage.dev/styles/
+
 ## Referanser
 (Font, n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/font_1
 
