@@ -21,6 +21,12 @@
 <dd>sett av skrifttegn av en bestemt type ; skriftsnitt ; skrifttype ; tegnsett (Font, n.d,)</dd> 
 </dl>
 
+<dl>
+<dt>Cascading Style Sheets (CSS)</dt>
+<dd>is a simple mechanism for adding style (e.g., fonts, colors, spacing) to Web documents (https://www.w3.org/Style/CSS/Overview.en.html)</dd> 
+</dl>
+
+
 # Foreløpige tanker
 
 Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempel, i barneårene oppfatter man visuelt stimuli annerledes enn når man blir voksen. 
@@ -37,6 +43,8 @@ Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempe
 https://tldp.org/HOWTO/Font-HOWTO/fontech.html
 
 http://dynamicstatements.com/glossary.aspx
+
+https://www.w3.org/Style/CSS/Overview.en.html
 
 
 
