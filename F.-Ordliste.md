@@ -8,6 +8,16 @@
 <dd> sett av vedtatte prinsipper eller regler for hvordan noe skal være ("Standard," n.d.)</dd>
 </dl>
 
+# Engelske ord og uttrykk
+<dl>
+<dt></dt>
+<dd> ... switch from one effect, feature, or state to another by using a toggle.
+For eksempel <em>the play/pause button toggles between those functions</em> eller <em>click to toggle the flexbox overlay for this element</em> ("Toggle", n.d.)</dd>
+</dl>
+
 # Referanser
-Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap 
+Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
+ 
 Standard. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/standard_1
+
+Toggle. (n.d.). In Google Translate. Retreived July 8, 2021, from https://translate.google.com/?sl=en&tl=no&text=toggle&op=translate
