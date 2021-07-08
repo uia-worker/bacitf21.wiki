@@ -10,8 +10,9 @@
 
 # Engelske ord og uttrykk
 <dl>
-<dt></dt>
-<dd> ... switch from one effect, feature, or state to another by using a toggle.
+<dt>Toggle (no. veksle; bytte)</dt>
+<dd> switch from one effect, feature, or state to another by using a toggle; a key or command that toggles between two modes, such as the caps lock key
+
 For eksempel <em>the play/pause button toggles between those functions</em> eller <em>click to toggle the flexbox overlay for this element</em> ("Toggle", n.d.)</dd>
 </dl>
 
