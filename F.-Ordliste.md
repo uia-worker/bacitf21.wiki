@@ -1,11 +1,15 @@
 # Diverse ord og uttrykk
 <dl>
+
 <dt>Bootstrap</dt>
 <dd>ifølge ("Bootstrap," n.d.) og i kategorien <strong><em>IT</em></strong> er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
-</dl>
-<dl>
+
+<dt>Regnemaskin</dt>
+<dd>(elektronisk eller mekanisk) maskin til å utføre regneoperasjoner med ("Regnemaskin," n.d.)</dd>
+
 <dt>Standard</dt>
 <dd> sett av vedtatte prinsipper eller regler for hvordan noe skal være ("Standard," n.d.)</dd>
+
 </dl>
 
 # Engelske ord og uttrykk
@@ -18,6 +22,8 @@ For eksempel <em>the play/pause button toggles between those functions</em> elle
 
 # Referanser
 Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
+
+Regnemaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/regnemaskin
  
 Standard. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/standard_1
 
