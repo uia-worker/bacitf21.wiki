@@ -4,6 +4,9 @@
 <dt>Bootstrap</dt>
 <dd>ifølge ("Bootstrap," n.d.) og i kategorien <strong><em>IT</em></strong> er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
 
+<dt>Datamaskin</dt>
+<dd>IT  elektronisk maskin, innretning som kan programmeres til å utføre (matematiske) operasjoner på data  | jf. PC, mobiltelefon, nettbrett ("Datamaskin," n.d.)</dd>
+
 <dt>Regnemaskin</dt>
 <dd>(elektronisk eller mekanisk) maskin til å utføre regneoperasjoner med ("Regnemaskin," n.d.)</dd>
 
@@ -22,6 +25,8 @@ For eksempel <em>the play/pause button toggles between those functions</em> elle
 
 # Referanser
 Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
+
+Datamaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/datamaskin
 
 Regnemaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/regnemaskin
  
