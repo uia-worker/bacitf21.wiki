@@ -1,6 +1,9 @@
 # Diverse ord og uttrykk
 <dl>
 
+<dt>Applikasjon</dt>
+<dd>IT  program utformet for å løse spesielle oppgaver eller gi en bestemt type informasjon ; app ("Applikasjon," n.d.)</dd>
+
 <dt>Bootstrap</dt>
 <dd>ifølge ("Bootstrap," n.d.) og i kategorien <strong><em>IT</em></strong> er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
 
@@ -24,6 +27,8 @@ For eksempel <em>the play/pause button toggles between those functions</em> elle
 </dl>
 
 # Referanser
+Applikasjon. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/applikasjon
+
 Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
 
 Datamaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/datamaskin
