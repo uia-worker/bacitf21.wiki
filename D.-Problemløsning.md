@@ -3,7 +3,7 @@ Adoptert fra (Stølen, 2019).
 * Formulering av mål (betraktes med åpent syn; klare mål garanterer ikke optimalt resultat)
 * Nødvendighet og artefaktbehov (identifikasjon, dokumentasjon og analyse av artefaktbehov)
 * Kartlegging av relevante temaer (studier av eksisterende data, litteratur og systemer)
-* Plan for problemløsning
+* Plan for problemløsning/nyskapning (idegenerering ved presisering, dekomponering, forenkling, strukturert lesing, eksperimentering, diskusjon osv.)
 * Plan for evaluering 
 * Plan for dokumentering
 
