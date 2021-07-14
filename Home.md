@@ -11,7 +11,26 @@ Schedule for a typical week (subject to change):
 
 ![Tentativ plan høsten 2021 (versjon 7. juni 2021)](https://github.com/uia-worker/bacitf21/blob/main/images/tentative-schedule-v2021-06-07.png)
 
-Plan for øktene (sykluser):
+# Om læringsprosessen
+
+La oss ta et utgangspunkt i en tanke om at en læringsprosess foregår inn i hver enkel person. Utifra det kan vi anta at det er opp til personen selv å bestemme seg for å lære eller ville å lære. Viljen til å lære avhenger av den biologiske organismens behov, temporal og spatial setting (tid og omgivelser) og kommunikasjonsmekanismer. Vi kan også kalle det for nødvendighet. For eksempel, kan hver enkel spørre seg selv, - hvorfor er det nødvendig for meg å lære om webapplikasjoner? Og det er ikke et trivielt spørsmål. For å kunne besvare det, må hver enkel besvare andre spørsmål først. Hvorfor vil jeg studere? Hvorfor vil jeg studere i Kristiansand? Hvorfor akkurat dette studieprogrammet? 
+
+De fleste av oss kommuniserer ved hjelp av språk og det står derfor sentralt i all læring. For å kunne uttrykke oss samt kommunisere med andre, må vi strukturere våre tanker og gi mening til ord og uttrykk. Første er det en nyskapningsprosess for hvert enkelt og så utvikle seg til en nyskapningsprosess for et team. Det finnes mange anbefalinger for å erverve kunnskap og studere verden rundt oss. I følge Stølen (2019), "innen teknologivitenskap er evaluering av eksisterende teknologi en kilde til inspirasjon og kreativitet." De fleste aktivitetene i dette emne og i dette studiet generelt, dreire seg om å utforske og evaluere eksisterende teknologi. 
+
+Vi vil bruke samme struktur for alle våre økter:
+* Viktige begreper
+* Viktig å lære
+* Sentrale verktøy (vanligvis anbefalt)
+* Oppgaver (vanligvis problemløsning, men i starten kan være en del imitasjon)
+* Vurderingskriterier for å bestå oppgaven
+* Godkjenningsprosedurer
+* Referanser
+
+Vi etterstreber å bruke norsk (vanligvis bokmål) så mye som mulig. Vi sjekker de norske begrepene mot Det Norske Akademis Ordbok (sett inn linken med markdown: naob.no). Vi vil bruke engelske begrep og uttrykk der hvor oversettelse virker uegnet (en følelse). Disse vil vi prøve alltid å legge i anførselstegn.
+
+Vi bruker Oxford dictionary som et grunnlag for engelske begrep og uttrykk.
+
+# Plan for øktene (sykluser) i IS-114:
 * Uke 35: [Introduksjon i web-utvikling](../wiki/1.-Introduksjon-i-web-utvikling)
 * Uke 36: [Om HyperText Markup Language](../wiki/2.-HyperText-Markup-Language)
 * Uke 37: [Om Cascading Style Sheets]
