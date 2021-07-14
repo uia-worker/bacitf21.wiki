@@ -24,6 +24,8 @@ Automattic. (n.d). P2 team's demo. https://automatticp2demo.wordpress.com/
 
 Karlsen, T. (2005). Målstyrt samarbeid og informasjon (3. utgave). Universitetsforlaget.
 
+Karlsen, J., T. (2013). Prosjektledelse: fra initiering til gevinstrealisering (3. utgave). Universitetsforlaget.
+
 Karlsen, J., T. (2020). Prosjektledelse: fra initiering til gevinstrealisering (5. utgave). Universitetsforlaget.
 
 Stølen, K. (2019). Teknologivitenskap. Forksningsmetode for teknologer. Universitetsforlaget.
