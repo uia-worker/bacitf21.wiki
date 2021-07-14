@@ -6,10 +6,24 @@ Adoptert fra (Stølen, 2019).
 * Plan for problemløsning
 * Plan for evaluering 
 * Plan for dokumentering
-Relatert til (Karslen, 2020):
-* Initiering og valg av prosjekter
+
+Relatert til (Karslen, 2013):
+* Initiering og valg av prosjekter (nødvendighet, artefaktbehov, mål)
 * Definering av prosjektet
-* ...
+* Tidsplanlegging, kostnadsestimering og budsjettering (plan for problemløsning)
+* Ressursplanlegging 
+* Styring og oppfølging
+* Håndtering av usikkerhet (risikoanalyse)
+* Kunnskap, læring og erfaringsoverføring (plan for evaluering og plan for dokumentering)
+* Avslutning og gevinstrealisering (plan for dokumentering)
+
+Karlsen (2013) beskriver i tillegg flere avgrensede aktiviteter/temaer relater til prosess og ledelse: 
+* Prosjektlederen og prosjektledelse
+* Organisering
+* Innkjøp og kontraktsadministrasjon
+* Daglig prosjektarbeid
+* Interessenter og omgivelser
+Dette kan relateres til Stølens (2019) fase _plan for problemløsning_. 
 
 ## Formulering av mål
 Eksempler: 
