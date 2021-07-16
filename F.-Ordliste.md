@@ -7,8 +7,20 @@
 <dt>Bootstrap</dt>
 <dd>ifølge ("Bootstrap," n.d.) og i kategorien <strong><em>IT</em></strong> er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
 
+<dt>Databrikke</dt>
+<dd>IT  halvlederenhet, silisiumbrikke som er underlag for strømkretser i datamaskin ; chip  | jf. minnebrikke ("Databrikke," n.d.)</dd>
+
 <dt>Datamaskin</dt>
 <dd>IT  elektronisk maskin, innretning som kan programmeres til å utføre (matematiske) operasjoner på data  | jf. PC, mobiltelefon, nettbrett ("Datamaskin," n.d.)</dd>
+
+<dt>Kort</dt>
+<dd>
+* 1.4  kort utstyrt med hull brukt for å registrere og bearbeide informasjon  | jf. hullkort ("Kort," n.d.)
+* IT  kretskort ("Kort," n.d.)
+</dd>
+
+<dt>Kretskort</dt>
+<dd>ELEKTRONIKK  plate/kort bestykket med elektroniske komponenter  | jf. krets ("Kretskort," n.d.)</dd>
 
 <dt>Regnemaskin</dt>
 <dd>(elektronisk eller mekanisk) maskin til å utføre regneoperasjoner med ("Regnemaskin," n.d.)</dd>
@@ -26,14 +38,24 @@
 For eksempel <em>the play/pause button toggles between those functions</em> eller <em>click to toggle the flexbox overlay for this element</em> ("Toggle", n.d.)</dd>
 </dl>
 
+# Forkortelser
+<dl>
+<dt>SCSI</dt>
+<dd>Small Computer System Interface (sekundær lagringsenhet</dd>
+<dt>HBA</dt>
+<dd>Host Bus Adapter (en kontrollenhet, som en databrikke eller et kretskort, som lar en SCSI enhet å kommunisere med operativsystemet ved hjelp av en databuss)</dd>
+</dl>
+
 # Referanser
 Applikasjon. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/applikasjon
 
-Bootstrap. (n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
+Bootstrap. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
 
-Datamaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/datamaskin
+Databrikke. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/databrikke
 
-Regnemaskin. (n.d). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/regnemaskin
+Datamaskin. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/datamaskin
+
+Regnemaskin. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/regnemaskin
  
 Standard. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/standard_1
 
