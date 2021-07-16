@@ -10,6 +10,9 @@
 <dt>Buss</dt>
 <dd>IT  forbindelse som overfører binære data (signaler) mellom komponenter i en datamaskin eller mellom elektroniske enheter ; databuss ("Buss," n.d.)</dd>
 
+<dt>Chip</dt>
+<dd>IT  tynn brikke med integrerte kretser ; databrikke ("Chip," n.d.)</dd>
+
 <dt>Databrikke</dt>
 <dd>IT  halvlederenhet, silisiumbrikke som er underlag for strømkretser i datamaskin ; chip  | jf. minnebrikke ("Databrikke," n.d.)</dd>
 
@@ -59,6 +62,8 @@ Applikasjon. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, fro
 Bootstrap. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
 
 Buss. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/buss_2
+
+Chip. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/chip
 
 Databrikke. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/databrikke
 
