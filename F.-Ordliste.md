@@ -7,8 +7,14 @@
 <dt>Bootstrap</dt>
 <dd>ifølge ("Bootstrap," n.d.) og i kategorien <strong><em>IT</em></strong> er det oppstart av (operativsystem i) datamaskin eller et program som sørger for bootstrap (sirkulær referanse)</dd>
 
+<dt>Buss</dt>
+<dd>IT  forbindelse som overfører binære data (signaler) mellom komponenter i en datamaskin eller mellom elektroniske enheter ; databuss ("Buss," n.d.)</dd>
+
 <dt>Databrikke</dt>
 <dd>IT  halvlederenhet, silisiumbrikke som er underlag for strømkretser i datamaskin ; chip  | jf. minnebrikke ("Databrikke," n.d.)</dd>
+
+<dt>Databuss</dt>
+<dd>IT  buss (("Databuss," n.d.); se "Buss" (n.d.))</dd>
 
 <dt>Datamaskin</dt>
 <dd>IT  elektronisk maskin, innretning som kan programmeres til å utføre (matematiske) operasjoner på data  | jf. PC, mobiltelefon, nettbrett ("Datamaskin," n.d.)</dd>
@@ -52,7 +58,11 @@ Applikasjon. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, fro
 
 Bootstrap. (n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/bootstrap
 
+Buss. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/buss_2
+
 Databrikke. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/databrikke
+
+Databuss. (n.d.). In Det Norske Akademis Ordbok. Retreived July 16, 2021, from https://naob.no/ordbok/databuss
 
 Datamaskin. (n.d.). In Det Norske Akademis Ordbok. Retreived July 13, 2021, from https://naob.no/ordbok/datamaskin
 
