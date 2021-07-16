@@ -15,8 +15,9 @@
 
 <dt>Kort</dt>
 <dd>
-* 1.4  kort utstyrt med hull brukt for å registrere og bearbeide informasjon  | jf. hullkort ("Kort," n.d.)
-* IT  kretskort ("Kort," n.d.)
+<ul>
+<li>1.4  kort utstyrt med hull brukt for å registrere og bearbeide informasjon  | jf. hullkort ("Kort," n.d.)</li>
+<li>IT  kretskort ("Kort," n.d.)</li>
 </dd>
 
 <dt>Kretskort</dt>
