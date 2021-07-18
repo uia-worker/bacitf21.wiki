@@ -26,9 +26,13 @@ Vi vil bruke samme struktur for alle våre økter:
 * Godkjenningsprosedurer
 * Referanser
 
-Vi etterstreber å bruke norsk (vanligvis bokmål) så mye som mulig. Vi sjekker de norske begrepene mot Det Norske Akademis Ordbok (sett inn linken med markdown: naob.no). Vi vil bruke engelske begrep og uttrykk der hvor oversettelse virker uegnet (en følelse). Disse vil vi prøve alltid å legge i anførselstegn.
+## Om språk
+Vi etterstreber å bruke norsk (vanligvis bokmål) så mye som mulig. Vi sjekker de norske begrepene mot Det Norske Akademis Ordbok (sett inn linken med markdown: naob.no). Vi vil bruke engelske begrep og uttrykk der hvor oversettelse virker uegnet (en følelse). Vi bruker Oxford dictionary som en hovedreferanse for engelske begrep og uttrykk.
 
-Vi bruker Oxford dictionary som et grunnlag for engelske begrep og uttrykk.
+## Typografiske konvensjoner
+Anførselstegn og kursiv brukes for engelske uttrykk når brukes i norske setninger. For eksempel, "_preemptive scheduling_" beskriver en klasse med ressursfordelingsalgoritmer mellom flere agenter, hvor ressursene allokeres til en agent for en begrenset tid for så å bli fratatt igjen slik at agenten må på nytt vente i kø (for de som er klare til å bruke ressurser) før den får tildelt ressursene igjen.
+
+
 
 # Plan for øktene (sykluser) i IS-114:
 * Uke 35: [Introduksjon i web-utvikling](../wiki/1.-Introduksjon-i-web-utvikling)
