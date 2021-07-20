@@ -1,9 +1,9 @@
 # Welcome to the bachelor studies in IT and Information systems!
 This is first-semester program. 
 There are 3 subjects:
-* IS-100 (tirsdager kl. 10-12 og fredager kl. 8-13 = 7 timer)
-* IS-104 (onsdager kl. 8-13 = 5 timer)
-* IS-114 (mandager og torsdager kl. 10-14 = 8 timer)
+* IS-100 
+* IS-104 
+* IS-114 
 
 There will be 12 mentors. 
 
@@ -11,7 +11,7 @@ Schedule for a typical week (subject to change):
 
 ![Tentativ plan høsten 2021 (versjon 20. juli 2021)](https://github.com/uia-worker/bacitf21/blob/main/images/tentative-schedule-v2021-07-20.png)
 
-# Om læringsprosessen
+# Om læringsprosessen i IS-114
 
 Homo Sapiens utviser en adferd, som i stor grad er basert på kommunikasjon og gruppetilhørighet. For å kunne tenke (mental manipulasjon), uttrykke seg (skrive og tale) og kommunisere med andre, må Homo Sapiens gi mening til ord, uttrykk, lyder og mønstre (diverse kodesystemer, f. eks. skriftlig språk). Tekning kan beskrives som en "nyskapningsprosess" for et individ basert på endringer i hjernens tilstand. Gjennom kommunikasjon med andre individer (vanligvis i en gruppe) kan det føre til en "nyskapningsprosess" i en gruppe (endringer i kulturen/gruppeadferd). 
 
