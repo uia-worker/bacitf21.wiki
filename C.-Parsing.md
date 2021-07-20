@@ -24,7 +24,7 @@
 # Om parsing av HTML
 
 ## Hva en parser?
-En parser er et dataprogram, som oversetter fra en representasjon av spesifiserte data til en annen representasjon. For eksempel, en HTML parser er et program som oversetter fra en tekst som følger HTML spesifikasjon (syntaks osv.) og oversetter til en representasjon, som kalles for "DOM-tree" (DOM - Document Object Model). Alle kompilatorer baserer seg også på en parser. En kompilator oversetter fra en kildekode til en representasjon, som kan utføres på et spesifikt platform, som består av et operativsystem (inneholder forskjellige programmer) og maskinvare arkitektur (for eksempel, x86 eller arm).
+En parser er et dataprogram, som oversetter fra en representasjon av spesifiserte data til en annen representasjon. For eksempel, en HTML parser er et program som oversetter fra en tekst som følger HTML spesifikasjonen (syntaks osv.) til en representasjon, som kalles for "DOM-tree" (DOM - Document Object Model). Alle kompilatorer baserer seg også på en parser. En kompilator oversetter fra en kildekode til en representasjon, som kan utføres på et spesifikt platform, som består av et operativsystem (inneholder forskjellige programmer) og maskinvare arkitektur (for eksempel, x86 eller arm).
 
 Hvordan er en HTML parser implementert?
 * 
