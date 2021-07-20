@@ -2,11 +2,19 @@
 
 <dl>
 
-<dt>Token (en.)</dt>
-<dd>f. Semiotics, etc. A particular and individual sign, as opposed to the type of which it is an instance. Quotation: "1971   J. B. Carroll et al. Word Frequency Bk. p. xix   A type is a particular word, counted just once, regardless of how many times it occurs; a token is any of the individual occurrences of the type." ("Token," n.d.). En mulig oversettelse til norsk er "et spesielt og individuelt tegn, i motsetning til typen som det er en instans av".</dd>
+<dt>Document ( fra latin documentum 'belærende eksempel, bevis')</dt>
+<dd>
+<ul>
+<li>ifølge ("Dokument," n.d.) 1  skriftlig fremstilling som kan brukes til å bevitne eller fastlegge en sak, et fenomen, en fremgangsmåte ; papir  | jf. skriftstykke, aktstykke; 2  IT  elektronisk tekst som kan lagres, redigeres og gjenfinnes</li>
+<li>ifølge Briet (1951) "any concrete or symbolic indication, preserved or recorded, for reconstructing or for proving a phenomenon, whether physical or mental." </li>
+</ul>
+</dd>
 
 <dt>Tegn</dt>
 <dd>4  SPRÅKVITENSKAP  meningsbærende (lydlig) enhet i språk ("Tegn," n.d.)</dd>
+
+<dt>Token (en.)</dt>
+<dd>f. Semiotics, etc. A particular and individual sign, as opposed to the type of which it is an instance. Quotation: "1971   J. B. Carroll et al. Word Frequency Bk. p. xix   A type is a particular word, counted just once, regardless of how many times it occurs; a token is any of the individual occurrences of the type." ("Token," n.d.). En mulig oversettelse til norsk er "et spesielt og individuelt tegn, i motsetning til typen som det er en instans av".</dd>
 
 </dl>
 
