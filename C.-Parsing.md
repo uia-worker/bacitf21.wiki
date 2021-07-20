@@ -10,6 +10,9 @@
 </ul>
 </dd>
 
+<dt>HTML or XML document (en.)</dt>
+<dd>Each document has an associated encoding (an encoding), content type (a string), URL (a URL), origin (an origin), type ("xml" or "html"), and mode ("no-quirks", "quirks", or "limited-quirks") (https://dom.spec.whatwg.org/#concept-document-encoding)</dd>
+
 <dt>Tegn</dt>
 <dd>4  SPRÅKVITENSKAP  meningsbærende (lydlig) enhet i språk ("Tegn," n.d.)</dd>
 
