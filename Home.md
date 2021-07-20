@@ -21,7 +21,7 @@ Noen av mønstre i diverse læringssituasjoner betraktes i et relativt nytt (og 
 
 I vårt studiet er fokus på informasjonsbehandling, dvs. hovedsakelig flytte og presentere informasjon om verdenen. For å kunne gjøre det, har Homo Sapiens designet og laget mange ting (vi kaller disse videre for artefakter), som for eksempel, elektroniske kretser, fiberkabler, skjermer osv. De fleste nye artefaktene ("nuyskapning") er i en sterk avhengighet til artefakter, som andre har utviklet. Med andre ord, bygger nye artefakter på allerede eksisterende artefakter og systemer av artefakter. Derfor har vi valgt å fokusere mye på utforskning av eksisterende artefakter i vårt studiet. I følge Stølen (2019), "innen teknologivitenskap er evaluering av eksisterende teknologi en kilde til inspirasjon og kreativitet." 
 
-Vi vil bruke samme struktur for alle våre økter:
+Vi foreslår følgende hjelpestruktur for design og gjennomføring av de diverse øktene (samlinger og gruppearbeid):
 * Viktige begreper
 * Viktig å lære
 * Sentrale verktøy (vanligvis anbefalt)
