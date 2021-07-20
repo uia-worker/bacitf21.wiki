@@ -2,7 +2,7 @@
 
 <dl>
 
-<dt>Document ( fra latin documentum 'belærende eksempel, bevis')</dt>
+<dt>Dokument ( fra latin documentum 'belærende eksempel, bevis')</dt>
 <dd>
 <ul>
 <li>ifølge ("Dokument," n.d.) 1  skriftlig fremstilling som kan brukes til å bevitne eller fastlegge en sak, et fenomen, en fremgangsmåte ; papir  | jf. skriftstykke, aktstykke; 2  IT  elektronisk tekst som kan lagres, redigeres og gjenfinnes</li>
@@ -22,4 +22,6 @@
 </dl>
 
 # Referanser
-Token. (n.d.). In Oxford English Dictionary. Retrieved July 20, 2021, from Rhttps://www.oed.com/view/Entry/202947
+Dokument. (n.d.) In Det Norske Akademis Ordbok. Retreived July 20, 2021, from https://naob.no/ordbok/dokument
+
+Token. (n.d.). In Oxford English Dictionary. Retreived July 20, 2021, from https://www.oed.com/view/Entry/202947
