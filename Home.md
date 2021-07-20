@@ -9,7 +9,7 @@ There will be 12 mentors.
 
 Schedule for a typical week (subject to change):
 
-![Tentativ plan høsten 2021 (versjon 7. juni 2021)](https://github.com/uia-worker/bacitf21/blob/main/images/tentative-schedule-v2021-07-20.png)
+![Tentativ plan høsten 2021 (versjon 20. juli 2021)](https://github.com/uia-worker/bacitf21/blob/main/images/tentative-schedule-v2021-07-20.png)
 
 # Om læringsprosessen
 
