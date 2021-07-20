@@ -21,7 +21,15 @@
 
 </dl>
 
-# Referanser
-Dokument. (n.d.) In Det Norske Akademis Ordbok. Retreived July 20, 2021, from https://naob.no/ordbok/dokument
+# Om parsing av HTML
+* 
+* "Code point" https://infra.spec.whatwg.org/#code-point
 
-Token. (n.d.). In Oxford English Dictionary. Retreived July 20, 2021, from https://www.oed.com/view/Entry/202947
+# Referanser
+Dokument. (n.d.) In Det Norske Akademis Ordbok. Retrieved July 20, 2021, from https://naob.no/ordbok/dokument
+
+Mogensen, T., Æ. (n.d.). Basics of Compiler Design. Anniversary edition. Retrieved July 20, 2021, from http://hjemmesider.diku.dk/~torbenm/Basics/basics_lulu2.pdf
+
+Pike, R. (Aug 30, 2011). Lexical Parsing in Go. Retrieved July 20, 2021, from https://www.youtube.com/watch?v=HxaD_trXwRE
+
+Token. (n.d.). In Oxford English Dictionary. Retrieved July 20, 2021, from https://www.oed.com/view/Entry/202947
