@@ -13,9 +13,13 @@ Schedule for a typical week (subject to change):
 
 # Om læringsprosessen
 
-La oss ta et utgangspunkt i en tanke om at en læringsprosess foregår inn i hver enkel person. Utifra det kan vi anta at det er opp til personen selv å bestemme seg for å lære eller ville å lære. Viljen til å lære avhenger av den biologiske organismens behov, temporal og spatial setting (tid og omgivelser) og kommunikasjonsmekanismer. Vi kan også kalle det for nødvendighet. For eksempel, kan hver enkel spørre seg selv, - hvorfor er det nødvendig for meg å lære om webapplikasjoner? Og det er ikke et trivielt spørsmål. For å kunne besvare det, må hver enkel besvare andre spørsmål først. Hvorfor vil jeg studere? Hvorfor vil jeg studere i Kristiansand? Hvorfor akkurat dette studieprogrammet? 
+Homo Sapiens utviser en adferd, som i stor grad er basert på kommunikasjon og gruppetilhørighet. For å kunne tenke (mental manipulasjon), uttrykke oss (skrive og tale) og kommunisere med andre, må Homo Sapiens gi mening til ord og uttrykk (diverse kodesystemer, f. eks. skriftlig språk). Tekning er en "nyskapningsprosess" for et individ basert på endringer i hjernens tilstand. Gjennom kommunikasjon med andre individer (grupperinger) kan det føre til en "nyskapningsprosess" i en gruppe (endringer i kulturen). 
 
-De fleste av oss kommuniserer ved hjelp av språk og det står derfor sentralt i all læring. For å kunne uttrykke oss samt kommunisere med andre, må vi strukturere våre tanker og gi mening til ord og uttrykk. Første er det en nyskapningsprosess for hvert enkelt og så utvikle seg til en nyskapningsprosess for et team. Det finnes mange anbefalinger for å erverve kunnskap og studere verden rundt oss. I følge Stølen (2019), "innen teknologivitenskap er evaluering av eksisterende teknologi en kilde til inspirasjon og kreativitet." De fleste aktivitetene i dette emne og i dette studiet generelt, dreire seg om å utforske og evaluere eksisterende teknologi. 
+Det finnes mange anbefalinger (teorier) for hvordan å erverve kunnskap og studere verden rundt oss, og disse er ikke basert på eksakt vitenskap. Siden hvert individ og hver situasjon er unike, er det i de fleste tilfeller umulig å gjennomføre kontrollerte eksperimenter og også umulig å gjenta casestudies. En annen utfordring er at den som observerer, tar også selv del i kommunikasjonsprosesser med de som bli observert. Man kan ikke utelukke at observatør og de man observerer, påvirker hverandre. 
+
+Noen av mønstre i diverse læringssituasjoner betraktes i et relativt nytt (og ofte kritisert) forksningsfelt, - nevrovitenskap (Kaufer, n.d.). De viktigste poengene er at læring involverer endringer i hjernen, at moderat stress gir bedre læring, mens lite eller ekstrem stress er skadelig for læring, at adekvat søvn, ernæring og fysisk aktivitet har betydning for robust læring og at i aktiv læring utnyttes prosesser som stimulerer flere nevrale forbindelser i hjernen og utvikler minne (Kaufer, n.d.) 
+
+I følge Stølen (2019), "innen teknologivitenskap er evaluering av eksisterende teknologi en kilde til inspirasjon og kreativitet." 
 
 Vi vil bruke samme struktur for alle våre økter:
 * Viktige begreper
@@ -38,3 +42,7 @@ Anførselstegn og kursiv brukes for engelske uttrykk når brukes i norske setnin
 * Uke 35: [Introduksjon i web-utvikling](../wiki/1.-Introduksjon-i-web-utvikling)
 * Uke 36: [Om HyperText Markup Language](../wiki/2.-HyperText-Markup-Language)
 * Uke 37: [Om Cascading Style Sheets]
+
+
+# Referanser
+(Kaufer, n.d.). What can Neuroscience Research Teach Us about Teaching? 2021-07-20 from https://gsi.berkeley.edu/programs-services/hsl-project/hsl-speakers/kaufer/ 
