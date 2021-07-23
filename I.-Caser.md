@@ -2,5 +2,5 @@
 # Et dokument (lage et digitalt [ut]trykk)
 # Simulere en "frame buffer"
 <hr/>
-A frame buffer is nothing more than a piece of computer memory with a means for viewing what it holds.
+En rammebuffer er ikke annet enn et stykke dataminne som har et kodet innhold for visning på en dataskjerm.
 <hr/>
