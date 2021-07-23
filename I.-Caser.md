@@ -1,3 +1,6 @@
 # How We Roll (hovedcase)
-# Et dokument (lage et digitalt trykk)
-#
+# Et dokument (lage et digitalt [ut]trykk)
+# Simulere en "frame buffer"
+<div style="border: 2px blue;">
+A frame buffer is nothing more than a piece of computer memory with a means for viewing what it holds.
+</div>
