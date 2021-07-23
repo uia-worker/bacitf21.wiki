@@ -33,6 +33,8 @@ Tanke: Visuell persepsjon er individuell og avhenger også av alder. For eksempe
 
 Tanke: bruke noe som lignde på "Style Stage" prosjekt? https://stylestage.dev/styles/
 
+Sitat: "A digital paint program essentially does no more than simulate painting of a brush on a canvas. A digital paint system does much more, using the “simulation of painting” as a familiar metaphor to seduce artists into the new, perhaps forbidding, digital domain. Of course, they are both programs, but the term “system” will imply many more features; it will be more “complete.” In fact, a system might even use several well-integrated programs." (Smith, 2001)
+
 ## Referanser
 (Font, n.d). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/font_1
 
@@ -42,11 +44,17 @@ Tanke: bruke noe som lignde på "Style Stage" prosjekt? https://stylestage.dev/s
 
 (Skjermoppløsning, n.d.). In Det Norske Akademis Ordbok. Retreived July 7, 2021, from https://naob.no/ordbok/skjermoppl%C3%B8sning
 
+Smith, R., A. (2001). Digital Paint Systems: An Anecdotal and Historical Overview. In Digital Paint Systems:
+An Anecdotal and Historical Overview.
+
 https://tldp.org/HOWTO/Font-HOWTO/fontech.html
 
 http://dynamicstatements.com/glossary.aspx
 
 https://www.w3.org/Style/CSS/Overview.en.html
+
+
+ 
 
 
 
