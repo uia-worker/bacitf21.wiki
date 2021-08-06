@@ -53,6 +53,8 @@ http://dynamicstatements.com/glossary.aspx
 
 https://www.w3.org/Style/CSS/Overview.en.html
 
+https://webstyleguide.com/wsg2/graphics/dither.html
+
 
  
 
