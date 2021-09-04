@@ -24,7 +24,7 @@ I vårt studiet hovedfokuset er på informasjonsbehandling, dvs. hovedsakelig fl
 Vi foreslår følgende hjelpestruktur for design og gjennomføring av øktene/læringsperioder (samlinger og gruppearbeid):
 * Viktige begreper
 * Viktig å lære
-* Sentrale verktøy (anbefalt)
+* Sentrale verktøy (som en anbefaling)
 * Oppgaver (vanligvis problemløsning, men i starten kan være en del imitasjon)
 * Vurderingskriterier for å bestå oppgaven
 * Godkjenningsprosedurer
